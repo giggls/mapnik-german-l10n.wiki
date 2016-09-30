@@ -3,10 +3,8 @@
 Documentation How to install this software is available as part of the
 [sourcecode](https://github.com/giggls/mapnik-german-l10n/blob/master/INSTALL.md).
 
-What can be obtained here are two presentation slides from my talks at
-FOSSGIS 2016 (in German) and FOSS4G 2016 (in English).
-
-I also added links to the videos of the talks:
+What can be obtained here are two presentation slides and videos of
+my talks I held at FOSSGIS 2016 (in German) and FOSS4G 2016 (in English):
 
 * German Presentation [slides](slides/osm-l10n-de.pdf) and
   [Video](https://www.youtube.com/watch?v=E_z4Pz80CwA) from FOSSGIS 2016
