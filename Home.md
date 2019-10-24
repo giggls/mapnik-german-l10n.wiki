@@ -11,3 +11,6 @@ my talks I held at FOSSGIS 2016 (in German) and FOSS4G 2016 (in English):
   [Video](https://doi.org/10.5446/19720) from FOSSGIS 2016
 * English Presentation [slides](slides/osm-l10n-en.pdf) and
   [Video](https://doi.org/10.5446/20287) from FOSS4G 2016
+
+Some of the Ideas presented in these talks are already implemented.
+E.g. Thai transliteration is now done using [tltk](https://pypi.org/project/tltk/).
